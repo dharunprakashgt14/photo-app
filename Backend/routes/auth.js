@@ -3,6 +3,8 @@ const router = express.Router();
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
+console.log("auth.js loaded");
+
 
 // Register
 router.post('/register', async (req, res) => {
