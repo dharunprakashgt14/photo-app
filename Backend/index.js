@@ -25,4 +25,5 @@ app.get('/', (req, res) => res.send('Photo Gallery Backend is running'));
 
 // Start server
 const PORT = process.env.PORT || 5000;
+console.log("Auth routes loaded");
 app.listen(PORT, () => console.log(`Server started on port ${PORT}`));
